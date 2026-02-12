@@ -1,0 +1,311 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="color-scheme" content="light dark">
+  <title>Roast & Donut — Your Source for News, Roasts & Stories</title>
+  <meta name="description"
+    content="Discover the latest news, hilarious roasts, and engaging stories from our community">
+</head>
+
+<body>
+
+  <!-- Top Navigation -->
+  <nav class="top-nav">
+    <div class="nav-container">
+      <div class="nav-left">
+        <a href="index.html" class="nav-logo">
+          <h1>Roast & Donut</h1>
+        </a>
+      </div>
+
+      <div class="nav-center">
+        <div class="search-box-nav">
+          <svg width="18" height="18" viewBox="0 0 18 18" fill="none" class="search-icon">
+            <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5" />
+            <path d="M12.5 12.5L16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+          </svg>
+          <input type="text" placeholder="Search stories..." id="navSearch">
+        </div>
+      </div>
+
+      <div class="nav-right">
+        <a href="User Account Page.html" class="nav-link">Write</a>
+        <a href="Log-In Page.html" class="btn-nav-primary">Sign In</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero-section">
+    <div class="hero-container">
+      <h2 class="hero-title">Discover Stories Worth Your Time</h2>
+      <p class="hero-subtitle">News, roasts, and everything in between from our vibrant community</p>
+    </div>
+  </section>
+
+  <!-- Filter Bar -->
+  <div class="filter-bar">
+    <div class="filter-container">
+      <div class="filter-tabs">
+        <button class="filter-btn active" data-category="all">
+          <span>All Stories</span>
+        </button>
+        <button class="filter-btn" data-category="news">
+          <span>📰 News</span>
+        </button>
+        <button class="filter-btn" data-category="roast">
+          <span>🔥 Roasts</span>
+        </button>
+        <button class="filter-btn" data-category="nsfw">
+          <span>🔞 NSFW</span>
+        </button>
+      </div>
+
+      <select class="sort-select" id="sortSelect">
+        <option value="trending">Trending</option>
+        <option value="recent">Most Recent</option>
+        <option value="popular">Most Popular</option>
+      </select>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="main-content">
+    <div class="content-wrapper">
+
+      <!-- Featured Story -->
+      <article class="featured-story">
+        <div class="featured-image">
+          <img src="https://picsum.photos/seed/featured/1200/600" alt="Featured story">
+        </div>
+        <div class="featured-content">
+          <span class="featured-category roast">🔥 ROAST</span>
+          <h3 class="featured-title">The Epic Comeback That Broke the Internet</h3>
+          <p class="featured-excerpt">When this comedian faced the toughest heckler of their career, nobody expected
+            what happened next. The response was so perfect, it went viral within hours...</p>
+          <div class="featured-meta">
+            <div class="author-info">
+              <div class="author-avatar">LF</div>
+              <div class="author-details">
+                <span class="author-name">Leonel Ferreira</span>
+                <span class="story-info">5 min read • 2 hours ago</span>
+              </div>
+            </div>
+            <div class="story-stats-featured">
+              <span>12.5K views</span>
+              <span>•</span>
+              <span>425 likes</span>
+            </div>
+          </div>
+        </div>
+      </article>
+
+      <!-- Stories Grid -->
+      <div class="stories-section">
+        <h4 class="section-heading">Latest Stories</h4>
+
+        <div class="stories-grid" id="storiesGrid">
+
+          <!-- Story Card 1 -->
+          <article class="story-card" data-category="news">
+            <div class="card-image">
+              <img src="https://picsum.photos/seed/news1/600/400" alt="Story">
+              <span class="card-category news">NEWS</span>
+            </div>
+            <div class="card-content">
+              <h5 class="card-title">Tech Giant Announces Revolutionary AI Update</h5>
+              <p class="card-excerpt">Silicon Valley is buzzing after the surprise announcement that could change
+                everything we know about artificial intelligence...</p>
+              <div class="card-footer">
+                <div class="author-small">
+                  <div class="author-avatar-small">JD</div>
+                  <span class="author-name-small">Jane Doe</span>
+                </div>
+                <div class="card-meta">
+                  <span>4 min read</span>
+                  <span>•</span>
+                  <span>8.2K views</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Story Card 2 -->
+          <article class="story-card" data-category="roast">
+            <div class="card-image">
+              <img src="https://picsum.photos/seed/roast1/600/400" alt="Story">
+              <span class="card-category roast">ROAST</span>
+            </div>
+            <div class="card-content">
+              <h5 class="card-title">Celebrity Chef Gets Roasted by Michelin Inspector</h5>
+              <p class="card-excerpt">The legendary chef thought they'd seen it all, but this inspector's feedback was
+                absolutely savage...</p>
+              <div class="card-footer">
+                <div class="author-small">
+                  <div class="author-avatar-small">MC</div>
+                  <span class="author-name-small">Mike Chen</span>
+                </div>
+                <div class="card-meta">
+                  <span>3 min read</span>
+                  <span>•</span>
+                  <span>15.3K views</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Story Card 3 -->
+          <article class="story-card" data-category="news">
+            <div class="card-image">
+              <img src="https://picsum.photos/seed/news2/600/400" alt="Story">
+              <span class="card-category news">NEWS</span>
+            </div>
+            <div class="card-content">
+              <h5 class="card-title">Climate Summit Reaches Historic Agreement</h5>
+              <p class="card-excerpt">World leaders have finally agreed on concrete steps to address climate change,
+                marking a turning point in environmental policy...</p>
+              <div class="card-footer">
+                <div class="author-small">
+                  <div class="author-avatar-small">SK</div>
+                  <span class="author-name-small">Sarah Kim</span>
+                </div>
+                <div class="card-meta">
+                  <span>6 min read</span>
+                  <span>•</span>
+                  <span>22.1K views</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Story Card 4 -->
+          <article class="story-card" data-category="nsfw">
+            <div class="card-image">
+              <img src="https://picsum.photos/seed/nsfw1/600/400" alt="Story">
+              <span class="card-category nsfw">NSFW</span>
+            </div>
+            <div class="card-content">
+              <h5 class="card-title">Awkward Dating App Conversations Vol. 5</h5>
+              <p class="card-excerpt">We've compiled the most hilariously awkward, cringey, and downright wild dating
+                app messages of the month...</p>
+              <div class="card-footer">
+                <div class="author-small">
+                  <div class="author-avatar-small">AL</div>
+                  <span class="author-name-small">Alex Lee</span>
+                </div>
+                <div class="card-meta">
+                  <span>5 min read</span>
+                  <span>•</span>
+                  <span>18.7K views</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Story Card 5 -->
+          <article class="story-card" data-category="roast">
+            <div class="card-image">
+              <img src="https://picsum.photos/seed/roast2/600/400" alt="Story">
+              <span class="card-category roast">ROAST</span>
+            </div>
+            <div class="card-content">
+              <h5 class="card-title">Twitter Thread Destroys Crypto Bro's Logic</h5>
+              <p class="card-excerpt">An economist dismantled a crypto influencer's argument with such precision, the
+                thread went viral overnight...</p>
+              <div class="card-footer">
+                <div class="author-small">
+                  <div class="author-avatar-small">RP</div>
+                  <span class="author-name-small">Ryan Park</span>
+                </div>
+                <div class="card-meta">
+                  <span>4 min read</span>
+                  <span>•</span>
+                  <span>31.2K views</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Story Card 6 -->
+          <article class="story-card" data-category="news">
+            <div class="card-image">
+              <img src="https://picsum.photos/seed/news3/600/400" alt="Story">
+              <span class="card-category news">NEWS</span>
+            </div>
+            <div class="card-content">
+              <h5 class="card-title">Breakthrough in Medical Research Announced</h5>
+              <p class="card-excerpt">Scientists have made a discovery that could revolutionize treatment for millions
+                of patients worldwide...</p>
+              <div class="card-footer">
+                <div class="author-small">
+                  <div class="author-avatar-small">EM</div>
+                  <span class="author-name-small">Emma Martinez</span>
+                </div>
+                <div class="card-meta">
+                  <span>7 min read</span>
+                  <span>•</span>
+                  <span>19.8K views</span>
+                </div>
+              </div>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Load More -->
+        <div class="load-more-section">
+          <button class="btn-load-more" id="loadMore">Load More Stories</button>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <h3>Roast & Donut</h3>
+        <p>Your premium source for news, roasts, and stories</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-column">
+          <h4>Company</h4>
+          <a href="#">About</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+        </div>
+        <div class="footer-column">
+          <h4>Resources</h4>
+          <a href="#">Help Center</a>
+          <a href="#">Guidelines</a>
+          <a href="#">Terms</a>
+        </div>
+        <div class="footer-column">
+          <h4>Connect</h4>
+          <a href="#">Twitter</a>
+          <a href="#">Instagram</a>
+          <a href="#">Discord</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2026 Roast & Donut. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+
+</html>

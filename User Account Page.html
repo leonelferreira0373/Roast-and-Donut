@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="stylesheet" href="User Account Page styles.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="color-scheme" content="light dark">
+  <title>My Account — Roast & Donut</title>
+  <meta name="description" content="Manage your stories and account on Roast & Donut">
+</head>
+
+<body>
+
+  <!-- Top Navigation -->
+  <nav class="top-nav">
+    <div class="nav-container">
+      <div class="nav-left">
+        <a href="Main scroll Page.html" class="nav-logo">
+          <h1>Roast & Donut</h1>
+        </a>
+      </div>
+
+      <div class="nav-right">
+        <a href="New Story.html" class="btn-new-story">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <path d="M10 4v12m-6-6h12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+          <span>New Story</span>
+        </a>
+
+        <div class="user-menu">
+          <div class="user-avatar">LF</div>
+          <div class="user-dropdown">
+            <span class="user-name">Leonel Ferreira</span>
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+              <path d="M4 6l4 4 4-4" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                stroke-linejoin="round" />
+            </svg>
+          </div>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main class="main-wrapper">
+
+    <!-- Profile Header -->
+    <section class="profile-header">
+      <div class="profile-container">
+        <div class="profile-info">
+          <div class="profile-avatar-large" id="profileAvatar">
+            <span class="avatar-initials">LF</span>
+            <a href="Edit Profile.html" class="avatar-edit-btn" title="Edit Profile">
+              <svg width="16" height="16" viewBox="0 0 16 16" fill="currentColor">
+                <path
+                  d="M12.146 1.146a.5.5 0 0 1 .708 0l2 2a.5.5 0 0 1 0 .708l-9 9a.5.5 0 0 1-.168.11l-3 1a.5.5 0 0 1-.65-.65l1-3a.5.5 0 0 1 .11-.168l9-9zM11.207 2.5L13.5 4.793 14.793 3.5 12.5 1.207 11.207 2.5zm1.586 3L10.5 3.207 3 10.707V11h.5a.5.5 0 0 1 .5.5v.5h.5a.5.5 0 0 1 .5.5v.5h.293l7.5-7.5z" />
+              </svg>
+            </a>
+          </div>
+
+          <div class="profile-details">
+            <h2 class="profile-name">Leonel Ferreira</h2>
+            <p class="profile-bio">USA • Writer & Storyteller</p>
+            <div class="profile-stats">
+              <div class="stat">
+                <span class="stat-value">12</span>
+                <span class="stat-label">Stories</span>
+              </div>
+              <div class="stat">
+                <span class="stat-value">342</span>
+                <span class="stat-label">Likes</span>
+              </div>
+              <div class="stat">
+                <span class="stat-value">89</span>
+                <span class="stat-label">Comments</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tab Navigation -->
+    <div class="tabs-wrapper">
+      <div class="tabs-container">
+        <button class="tab-btn active" data-tab="stories">Your Stories</button>
+        <button class="tab-btn" data-tab="drafts">Drafts</button>
+        <button class="tab-btn" data-tab="activity">Activity</button>
+        <button class="tab-btn" data-tab="stats">Stats</button>
+      </div>
+    </div>
+
+    <!-- Content Container -->
+    <div class="content-container">
+
+      <!-- Stories Tab -->
+      <div class="tab-content active" id="stories-tab">
+        <div class="content-header">
+          <h3 class="section-title">Published Stories</h3>
+          <div class="content-actions">
+            <div class="search-box">
+              <svg width="18" height="18" viewBox="0 0 18 18" fill="none">
+                <circle cx="8" cy="8" r="6" stroke="currentColor" stroke-width="1.5" />
+                <path d="M12.5 12.5L16 16" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" />
+              </svg>
+              <input type="text" placeholder="Search your stories..." id="searchInput">
+            </div>
+            <select class="filter-select">
+              <option value="recent">Most Recent</option>
+              <option value="popular">Most Popular</option>
+              <option value="oldest">Oldest First</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="stories-grid" id="storiesGrid">
+          <!-- Story Card 1 -->
+          <article class="story-card">
+            <div class="story-image">
+              <img src="https://picsum.photos/seed/story1/600/400" alt="Story">
+              <span class="story-category roast">ROAST</span>
+            </div>
+            <div class="story-body">
+              <h4 class="story-title">The Most Epic Roast of 2026</h4>
+              <p class="story-excerpt">This comedian absolutely destroyed the heckler with the most creative comeback
+                we've seen this year...</p>
+              <div class="story-meta">
+                <span class="story-date">2 days ago</span>
+                <span class="story-stats">12.5K views • 245 likes</span>
+              </div>
+            </div>
+            <div class="story-actions">
+              <button class="action-btn" title="Edit">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor">
+                  <path
+                    d="M11.06 1.94a1.5 1.5 0 0 1 2.12 0l2.88 2.88a1.5 1.5 0 0 1 0 2.12l-9 9a1.5 1.5 0 0 1-.83.41l-3.5.5a.5.5 0 0 1-.58-.58l.5-3.5a1.5 1.5 0 0 1 .41-.83l9-9z" />
+                </svg>
+                Edit
+              </button>
+              <button class="action-btn" title="View">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor">
+                  <path d="M9 3.5c-5 0-8 5-8 5s3 5 8 5 8-5 8-5-3-5-8-5zm0 8.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" />
+                  <circle cx="9" cy="8.5" r="1.5" />
+                </svg>
+                View
+              </button>
+              <button class="action-btn delete" title="Delete">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor">
+                  <path
+                    d="M5.5 3h7l.5.5V5h2v1h-1v9.5l-.5.5h-9l-.5-.5V6h-1V5h2V3.5l.5-.5zm1 1v1h5V4h-5zm-2 2v9h9V6h-9z" />
+                  <path d="M7 7h1v7H7V7zm3 0h1v7h-1V7z" />
+                </svg>
+                Delete
+              </button>
+            </div>
+          </article>
+
+          <!-- Story Card 2 -->
+          <article class="story-card">
+            <div class="story-image">
+              <img src="https://picsum.photos/seed/story2/600/400" alt="Story">
+              <span class="story-category news">NEWS</span>
+            </div>
+            <div class="story-body">
+              <h4 class="story-title">Breaking: Major Tech Announcement</h4>
+              <p class="story-excerpt">Silicon Valley shakes as new AI technology promises to revolutionize the
+                industry...</p>
+              <div class="story-meta">
+                <span class="story-date">5 days ago</span>
+                <span class="story-stats">25.8K views • 512 likes</span>
+              </div>
+            </div>
+            <div class="story-actions">
+              <button class="action-btn">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor">
+                  <path
+                    d="M11.06 1.94a1.5 1.5 0 0 1 2.12 0l2.88 2.88a1.5 1.5 0 0 1 0 2.12l-9 9a1.5 1.5 0 0 1-.83.41l-3.5.5a.5.5 0 0 1-.58-.58l.5-3.5a1.5 1.5 0 0 1 .41-.83l9-9z" />
+                </svg>
+                Edit
+              </button>
+              <button class="action-btn">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor">
+                  <path d="M9 3.5c-5 0-8 5-8 5s3 5 8 5 8-5 8-5-3-5-8-5zm0 8.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" />
+                  <circle cx="9" cy="8.5" r="1.5" />
+                </svg>
+                View
+              </button>
+              <button class="action-btn delete">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor">
+                  <path
+                    d="M5.5 3h7l.5.5V5h2v1h-1v9.5l-.5.5h-9l-.5-.5V6h-1V5h2V3.5l.5-.5zm1 1v1h5V4h-5zm-2 2v9h9V6h-9z" />
+                  <path d="M7 7h1v7H7V7zm3 0h1v7h-1V7z" />
+                </svg>
+                Delete
+              </button>
+            </div>
+          </article>
+
+          <!-- Story Card 3 -->
+          <article class="story-card">
+            <div class="story-image">
+              <img src="https://picsum.photos/seed/story3/600/400" alt="Story">
+              <span class="story-category nsfw">NSFW</span>
+            </div>
+            <div class="story-body">
+              <h4 class="story-title">Adults Only: Wild Party Confessions</h4>
+              <p class="story-excerpt">People share their most outrageous party stories that will leave you
+                speechless...</p>
+              <div class="story-meta">
+                <span class="story-date">1 week ago</span>
+                <span class="story-stats">18.2K views • 389 likes</span>
+              </div>
+            </div>
+            <div class="story-actions">
+              <button class="action-btn">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor">
+                  <path
+                    d="M11.06 1.94a1.5 1.5 0 0 1 2.12 0l2.88 2.88a1.5 1.5 0 0 1 0 2.12l-9 9a1.5 1.5 0 0 1-.83.41l-3.5.5a.5.5 0 0 1-.58-.58l.5-3.5a1.5 1.5 0 0 1 .41-.83l9-9z" />
+                </svg>
+                Edit
+              </button>
+              <button class="action-btn">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor">
+                  <path d="M9 3.5c-5 0-8 5-8 5s3 5 8 5 8-5 8-5-3-5-8-5zm0 8.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z" />
+                  <circle cx="9" cy="8.5" r="1.5" />
+                </svg>
+                View
+              </button>
+              <button class="action-btn delete">
+                <svg width="18" height="18" viewBox="0 0 18 18" fill="currentColor">
+                  <path
+                    d="M5.5 3h7l.5.5V5h2v1h-1v9.5l-.5.5h-9l-.5-.5V6h-1V5h2V3.5l.5-.5zm1 1v1h5V4h-5zm-2 2v9h9V6h-9z" />
+                  <path d="M7 7h1v7H7V7zm3 0h1v7h-1V7z" />
+                </svg>
+                Delete
+              </button>
+            </div>
+          </article>
+
+        </div>
+      </div>
+
+      <!-- Drafts Tab -->
+      <div class="tab-content" id="drafts-tab">
+        <div class="empty-state">
+          <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+            <path d="M20 12h24l8 8v32a4 4 0 01-4 4H16a4 4 0 01-4-4V16a4 4 0 014-4z" stroke="currentColor"
+              stroke-width="2" fill="none" />
+            <path d="M44 12v8h8" stroke="currentColor" stroke-width="2" fill="none" />
+          </svg>
+          <h3>No drafts yet</h3>
+          <p>Your unfinished stories will appear here</p>
+        </div>
+      </div>
+
+      <!-- Activity Tab -->
+      <div class="tab-content" id="activity-tab">
+        <div class="content-header">
+          <h3 class="section-title">Recent Activity</h3>
+        </div>
+
+        <div class="activity-feed">
+          <div class="activity-item">
+            <div class="activity-icon roast">🔥</div>
+            <div class="activity-content">
+              <p class="activity-text"><strong>Your roast</strong> "The Most Epic Roast of 2026" got 45 new likes</p>
+              <span class="activity-time">2 hours ago</span>
+            </div>
+          </div>
+
+          <div class="activity-item">
+            <div class="activity-icon news">📰</div>
+            <div class="activity-content">
+              <p class="activity-text"><strong>News story</strong> "Breaking: Major Tech Announcement" was published</p>
+              <span class="activity-time">1 day ago</span>
+            </div>
+          </div>
+
+          <div class="activity-item">
+            <div class="activity-icon nsfw">🔞</div>
+            <div class="activity-content">
+              <p class="activity-text"><strong>NSFW post</strong> reached 100 views milestone</p>
+              <span class="activity-time">3 days ago</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Stats Tab -->
+      <div class="tab-content" id="stats-tab">
+        <div class="content-header">
+          <h3 class="section-title">Your Statistics</h3>
+        </div>
+
+        <div class="stats-grid">
+          <div class="stat-card">
+            <div class="stat-icon" style="background: linear-gradient(135deg, #ff6b35, #ff5722);">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5" />
+              </svg>
+            </div>
+            <div class="stat-info">
+              <span class="stat-number">56.2K</span>
+              <span class="stat-name">Total Views</span>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon" style="background: linear-gradient(135deg, #e91e63, #c2185b);">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                <path
+                  d="M20.84 4.61a5.5 5.5 0 00-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 00-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 000-7.78z" />
+              </svg>
+            </div>
+            <div class="stat-info">
+              <span class="stat-number">1,146</span>
+              <span class="stat-name">Total Likes</span>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon" style="background: linear-gradient(135deg, #2196f3, #1976d2);">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                <path
+                  d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" />
+              </svg>
+            </div>
+            <div class="stat-info">
+              <span class="stat-number">428</span>
+              <span class="stat-name">Comments</span>
+            </div>
+          </div>
+
+          <div class="stat-card">
+            <div class="stat-icon" style="background: linear-gradient(135deg, #4caf50, #388e3c);">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="white">
+                <path d="M18 20V10M12 20V4M6 20v-6" />
+              </svg>
+            </div>
+            <div class="stat-info">
+              <span class="stat-number">4.2K</span>
+              <span class="stat-name">Avg. Views/Story</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- New Story Modal -->
+  <div class="modal" id="storyModal">
+    <div class="modal-overlay" id="modalOverlay"></div>
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3>Create New Story</h3>
+        <button class="modal-close" id="modalClose">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
+            <path d="M18 6L6 18M6 6l12 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+          </svg>
+        </button>
+      </div>
+
+      <form class="story-form" id="storyForm">
+        <div class="form-group">
+          <label for="storyTitle">Story Title</label>
+          <input type="text" id="storyTitle" name="storyTitle" placeholder="Enter a compelling title..." required>
+        </div>
+
+        <div class="form-group">
+          <label for="storyCategory">Category</label>
+          <div class="category-pills">
+            <input type="radio" name="category" id="catNews" value="news" required>
+            <label for="catNews" class="pill-btn">📰 News</label>
+
+            <input type="radio" name="category" id="catRoast" value="roast">
+            <label for="catRoast" class="pill-btn">🔥 Roast</label>
+
+            <input type="radio" name="category" id="catNsfw" value="nsfw">
+            <label for="catNsfw" class="pill-btn">🔞 NSFW</label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <label for="storyContent">Content</label>
+          <div class="editor-toolbar">
+            <button type="button" class="toolbar-btn" data-cmd="bold"><strong>B</strong></button>
+            <button type="button" class="toolbar-btn" data-cmd="italic"><em>I</em></button>
+            <button type="button" class="toolbar-btn" data-cmd="underline"><u>U</u></button>
+            <div class="toolbar-divider"></div>
+            <button type="button" class="toolbar-btn" id="insertImage">📷</button>
+            <input type="file" id="inlineImage" accept="image/*" hidden multiple>
+          </div>
+          <div class="rich-editor" id="storyContent" contenteditable="true"
+            data-placeholder="Start writing your story..."></div>
+          <input type="hidden" name="content" id="contentHidden">
+          <div class="editor-footer">
+            <span class="read-time" id="readTime">0 min read • 0 words</span>
+          </div>
+        </div>
+
+        <div class="form-actions">
+          <button type="button" class="btn-secondary" id="saveDraft">Save as Draft</button>
+          <button type="submit" class="btn-primary">Publish Story</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="User Account Page script.js"></script>
+</body>
+
+</html>
